@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    
+    <h1 id="title">Dog Adoption Survey Form</h1>
+    <p id="description">Thank you for taking the time to fill this form</p>
+
+    <form id="survey-form">
+      <label for="name" id="name-label">Name:</label>
+<br>
+      <input id="name" type="text" required placeholder="Enter your name">
+<br>
+    <label for="email" id="email-label">Email:</label>
+<br>
+      <input id="email" type="email" required placeholder="Enter your email">
+<br>
+      <label for="number" id="number-label">Age:</label>
+<br>
+      <input id="number" type="number" min="5" max="100" required placeholder="Age">
+<br>
+<label for="dropdown">Which option best describes your living situation?</label>
+<br>
+      <select id="dropdown">
+        <option value="aparment">Apartment</option>
+        <option value="house">House</option>
+      </select>
+<br>
+<label>What type of dog are you most interested in.</labe>
+<br>
+      <input type="radio" name="radio-group" value="puppy">
+      <label for="puppy">Puppy.</label>
+<br>
+      <input type="radio" name="radio-group" value="young_dog">
+      <label for="young_dog">Young Dog.</label>
+<br>
+<label>What qualities are you looking for in a dog?</label>
+<br>
+<input type="checkbox" name="qualities" value="friendly">Friendly.
+<br>
+<input type="checkbox" name="qualities" value="pets">Good to other pets.
+<br>
+    <textarea id="comments" rows="8" cols="50" placeholder="Enter your Comments"></textarea>
+    <br>
+    <button id="submit">Submit</button>
+    </form>
+  </body>
+</html>
+
